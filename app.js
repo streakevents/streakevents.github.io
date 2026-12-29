@@ -132,6 +132,6 @@ function head(){
 let q=false;addEventListener('scroll',()=>{if(!q){q=true;requestAnimationFrame(()=>{q=false;head()})}},{passive:true});addEventListener('resize',()=>{pickScenes();head()});
 wideQ.addEventListener('change',()=>{pickScenes();label();head()});
 
-if(L)lang(1);else paint();
+if(L)paint();else lang(0);
 setCur('booth');pickScenes();head();
 })();
