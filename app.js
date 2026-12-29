@@ -5,7 +5,7 @@ let L=D.lang=='en'?1:0;const t=k=>T[k][L];
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),ease=x=>x<.5?2*x*x:1-(2-2*x)**2/2;
 
 /* ---------- request ---------- */
-const need=['booth','s360','carpet','full','stand','game'],st={occ:'',date:'',place:'',add:new Set()};
+const need=['booth','s360','carpet','full','stage','kosha','tables','stand','game'],st={occ:'',date:'',place:'',add:new Set()};
 try{const s=JSON.parse(sessionStorage.getItem('streak')||'{}');st.occ=s.occ||'';st.date=s.date||'';st.place=s.place||'';(s.add||[]).forEach(x=>need.includes(x)&&st.add.add(x))}catch(e){}
 const day=v=>{if(!v)return'';const[y,m,d]=v.split('-').map(Number);return L?new Date(y,m-1,d).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):`${d}/${m}/${y}`};
 function lines(extra){

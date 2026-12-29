@@ -63,7 +63,8 @@ html[lang=en] .cap h3{font-size:clamp(42px,12.6vw,60px)}.cap p{font-weight:700;f
 /* ---- the island ---- */
 .isle{background:#d9cfee;padding-bottom:8px}.isle h2{position:absolute;z-index:2;top:92px;inset-inline:var(--pad)}
 .isle-sc{position:relative;width:100%;max-width:620px;margin:auto;overflow:visible}.isle-sc.d{display:none}
-.lb{position:absolute;z-index:3;translate:-50% 0;background:#000;color:#fff;border-radius:10px;padding:6px 10px;font:400 17px/1 var(--h);white-space:nowrap;transition:background .2s,color .2s}html[lang=en] .lb{font:700 13px/1 M}.lb:after{content:"";position:absolute;inset:-9px -4px}.lb[aria-pressed=true]{background:var(--li);color:#000}
+.lb{position:absolute;z-index:3;translate:-50% 0;background:#000;color:#fff;border-radius:10px;padding:.36em .58em;font:400 clamp(13px,3.75vw,22px)/1 var(--h);white-space:nowrap;transition:background .2s,color .2s}html[lang=en] .lb{font:700 clamp(10.5px,2.85vw,17px)/1 M;padding:.55em .6em;border-radius:8px}.lb:after{content:"";position:absolute;inset:-9px -3px}.lb[aria-pressed=true]{background:var(--li);color:#000}
+html[lang=en] .isle-sc.m [data-t=l_stage]{left:45.5%!important}html[lang=en] .isle-sc.m [data-t=l_game]{left:77%!important}html[lang=en] .isle-sc.m [data-t=l_booth]{left:58%!important;font-size:clamp(9.5px,2.6vw,16px)}
 .itx{position:absolute;z-index:2;inset-inline:var(--pad);bottom:110px;font-size:clamp(17px,5vw,22px);line-height:1.4;font-weight:700}.itx p{margin-bottom:12px;max-width:74vw}html[lang=en] .itx{font-size:15px;left:30vw;bottom:84px}html[lang=en] .itx .btn{font-size:15px;padding:0 16px}html[lang=en] .isle h2{left:31vw;right:14px;font-size:min(9.4vw,58px)}
 
 /* ---- occasion ---- */
